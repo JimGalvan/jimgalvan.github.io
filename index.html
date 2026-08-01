@@ -82,10 +82,10 @@
                     </a>
                     <div class="project-content">
                         <h3>Sumo Car - Multiplayer 3D Driving Game</h3>
-                        <p>Built a real-time multiplayer 3D driving game using TypeScript, Three.js, and Rapier on the frontend with a Rust and Tokio backend. The main frontend challenge was keeping the codebase manageable as complexity grew. I structured every game object as a class that owns both its physics body and its 3D mesh together. That single decision kept the code clean, readable, and easy to extend.</p>
-                        <p>The Rust backend acts as the central hub. Each client sends its car position, rotation, and tire state over WebSockets. The backend distributes that state to every other connected player and handles the details that need a single source of truth: assigning each player a color, setting their starting position, and storing their name.</p>
+                        <p>Sumo Car is a real-time multiplayer driving game built with Three.js, Rapier, TypeScript, and a Rust backend. Players drive physics-based cars in a shared 3D environment while their movement is synchronized through WebSockets.</p>
                         <div class="read-more-content" hidden>
-                            <p>On the physics side, acceleration applies an impulse scaled by the car's mass and delta time. Steering applies a torque force rather than rotating the car directly, which gives the handling a natural feel. Tokio handles all backend concurrency using safe async data structures so multiple simultaneous connections never step on each other.</p>
+                            <p>Each game object combines its Three.js mesh with its Rapier physics body, keeping the visual and physical representations together. Cars accelerate through mass- and time-based impulses, while steering uses torque to produce movement that feels physical rather than scripted.</p>
+                            <p>The Rust server uses Tokio to manage concurrent connections and distribute each player's position, rotation, and tire state. It also acts as the shared source of truth for player names, colors, and starting positions.</p>
                         </div>
                         <button class="read-more-btn" onclick="toggleReadMore(this)">Read more</button>
                         <div class="project-tech">
@@ -94,7 +94,7 @@
                             <span class="tag">Rapier</span>
                             <span class="tag">WebSockets</span>
                             <span class="tag">Rust</span>
-                            <span class="tag">Multiplayer</span>
+                            <span class="tag">Tokio</span>
                             <span class="tag">3D Physics</span>
                         </div>
                         <a href="https://sumo-car.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary project-btn">Play Game</a>
@@ -108,18 +108,18 @@
                         <span class="img-caption">Representative inspection image. Visuals anonymized and simplified.</span>
                     </div>
                     <div class="project-content">
-                        <h3>Computer Vision Quality Inspection System - Alphatec Spine</h3>
-                        <p>Developed and deployed deep learning-based computer vision models for surgical screw detection and quality inspection using YOLOv8 and PyTorch. The core challenge was making the system reliable across real-world variability: inconsistent lighting conditions, varying camera angles, and differences in photo quality between controlled and field environments.</p>
-                        <p>To address this, I built OpenCV preprocessing pipelines to enhance screw features through edge sharpening, contrast normalization, and noise reduction before inference, making the model's job significantly easier regardless of capture conditions.</p>
+                        <h3>Surgical Screw Detection - Computer Vision Quality-Inspection System</h3>
+                        <p>Developed and deployed a computer vision system for detecting surgical screws in inspection images using YOLOv8, PyTorch, Python, and OpenCV.</p>
                         <div class="read-more-content" hidden>
-                            <p>I also engineered iterative retraining workflows with targeted data augmentation to accommodate new scenarios and failure cases as they surfaced in production, continuously improving robustness without degrading performance on previously learned cases.</p>
+                            <p>The inference pipeline prepares images through contrast normalization, edge enhancement, sharpening, and noise reduction. This produces more consistent visual input across different lighting conditions, camera angles, and image quality levels.</p>
+                            <p>I also created repeatable retraining workflows that use targeted data augmentation to incorporate new image scenarios and production failure cases. Each model update is evaluated against previously learned examples to improve detection without introducing regressions.</p>
                         </div>
                         <button class="read-more-btn" onclick="toggleReadMore(this)">Read more</button>
                         <div class="project-tech">
                             <span class="tag">PyTorch</span>
                             <span class="tag">Deep Learning</span>
                             <span class="tag">OpenCV</span>
-                            <span class="tag">CV Models</span>
+                            <span class="tag">YOLOv8</span>
                             <span class="tag">Object Detection</span>
                             <span class="tag">Python</span>
                         </div>
@@ -130,11 +130,13 @@
                         <img src="assets/images/detection.png" alt="FoodPhotoEnhancer Detection" class="project-img" loading="lazy">
                     </a>
                     <div class="project-content">
-                        <h3>FoodPhotoEnhancer - AI Food Photography Enhancement</h3>
-                        <p><em>(Private Repository - App in Development)</em> Built an app that takes a food photo and enhances the main dish automatically. The hard part: food photos rarely have one clean subject. You get a plate surrounded by sides, sauces, toppings, utensils, and other dishes all competing for attention.</p>
-                        <p>The pipeline identifies the main subject without any custom training data. It uses Grounding DINO and SAM to detect and reconstruct the subject from its parts, treating a dish as a composite of the plate, toppings, sides, and surrounding elements rather than a single object. A weighted scoring algorithm then picks the right subject even when multiple dishes are present or the shot is taken from an unusual angle.</p>
+                        <h3>FoodPhotoEnhancer - AI Food-Photography Enhancement Pipeline</h3>
+                        <p>FoodPhotoEnhancer is an AI application that identifies the primary dish in a food photo and enhances it automatically.</p>
                         <div class="read-more-content" hidden>
-                            <p>The second challenge was deployment. Getting inference to run correctly on a server required setting up the right GPU drivers, making sure PyTorch was actually using the GPU, and tuning the stack so the pipeline ran fast enough to be usable. The app also runs on a Raspberry Pi for edge use cases where no server is available.</p>
+                            <p>The application combines Grounding DINO and SAM to locate food-related regions and generate detailed segmentation masks. Instead of treating a meal as one isolated object, the pipeline can associate related elements such as the plate, toppings, sides, and surrounding ingredients.</p>
+                            <p>A weighted scoring algorithm evaluates the detected regions and selects the most likely main subject when several dishes or food items appear in the same image.</p>
+                            <p>The inference environment supports GPU acceleration with PyTorch and can also run on a Raspberry Pi for edge deployments. The application is packaged with Docker and served through a Django backend.</p>
+                            <p><strong>Status:</strong> Private repository; application in development</p>
                         </div>
                         <button class="read-more-btn" onclick="toggleReadMore(this)">Read more</button>
                         <div class="project-tech">
@@ -143,11 +145,11 @@
                             <span class="tag">OpenCV</span>
                             <span class="tag">Computer Vision</span>
                             <span class="tag">SAM</span>
-                            <span class="tag">DINO</span>
+                            <span class="tag">Grounding DINO</span>
                             <span class="tag">Django</span>
                             <span class="tag">Docker</span>
                             <span class="tag">Python</span>
-                            <span class="tag">Edge Computing</span>
+                            <span class="tag">Raspberry Pi</span>
                         </div>
                         <a href="https://foodphotoenhancerweb-production.up.railway.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary project-btn">View Live Demo</a>
                     </div>
@@ -157,12 +159,12 @@
                         <img src="assets/images/projects/menu.png" alt="NexMenus Platform" class="project-img" loading="lazy">
                     </a>
                     <div class="project-content">
-                        <h3>NexMenus - Multi-tenant SaaS Platform</h3>
-                        <p>Built NexMenus, a SaaS platform where restaurants manage their menus, websites, and online orders. The first real challenge was Stripe. Integrating payments for the first time meant understanding the webhook lifecycle, handling callbacks safely, and designing a subscription that gives users real value at a fair price. Getting that wrong early would have broken the business model.</p>
-                        <p>Performance required its own solution. Restaurants upload photos, and loading full-size images on every page visit kills the experience. I built a utility that generates multiple thumbnail sizes and resolutions on upload, then the frontend pulls the right size lazily as the user scrolls.</p>
+                        <h3>NexMenus - Menu and Web-Presence Platform for Food Businesses</h3>
+                        <p>NexMenus is a multi-tenant platform that helps restaurants and other food businesses create, manage, and publish digital menus and business pages.</p>
                         <div class="read-more-content" hidden>
-                            <p>Spanish localization needed region detection and a proper translation layer applied consistently across the app. Email verification took longer than expected: setting up the email provider infrastructure, getting deliverability right, and testing the full verification flow across edge cases all added up. The onboarding page, where users land after purchasing, also required careful Stripe integration to read the right session state and show the correct next steps.</p>
-                            <p>Once real users started using it, Sentry became essential. Production errors you never see in development show up fast when actual people use your app, and having visibility into what breaks lets me fix things before they affect too many users.</p>
+                            <p>Businesses can organize menu categories, add item descriptions and photos, customize their branding, generate QR codes, and share mobile-friendly menu pages with customers. The platform also supports printable menus, localized content, and reusable business information across the customer-facing experience.</p>
+                            <p>The backend is built with Java, Quarkus, and PostgreSQL, while the frontend uses Angular and TypeScript. Uploaded images are processed into multiple sizes and stored in AWS S3 so each page can load an appropriate resolution instead of the original full-size file.</p>
+                            <p>The platform also includes Spanish localization, email verification, account onboarding, payment-related workflows, and production error monitoring. Sentry provides visibility into failures and unusual user states that may not appear during local testing.</p>
                         </div>
                         <button class="read-more-btn" onclick="toggleReadMore(this)">Read more</button>
                         <div class="project-tech">
@@ -170,8 +172,10 @@
                             <span class="tag">PostgreSQL</span>
                             <span class="tag">AWS S3</span>
                             <span class="tag">Angular</span>
+                            <span class="tag">TypeScript</span>
                             <span class="tag">Stripe</span>
                             <span class="tag">Quarkus</span>
+                            <span class="tag">Sentry</span>
                         </div>
                         <a href="https://nexmenus.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary project-btn">View Live</a>
                     </div>
