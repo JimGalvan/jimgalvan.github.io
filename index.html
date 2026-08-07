@@ -3,327 +3,552 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jim Galvan - Software Engineer | Cloud & Distributed Systems</title>
+    <meta name="description" content="Jim Galvan is a software engineer building production backend systems, distributed architectures, and AI-powered applications across C#, Java, and Python.">
+    <meta name="theme-color" content="#0b1117">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Jim Galvan — Backend, Distributed Systems & AI">
+    <meta property="og:description" content="Production backend systems, distributed architectures, and AI-powered applications.">
+    <meta property="og:url" content="https://jimgalvan.github.io/">
+    <meta property="og:image" content="https://jimgalvan.github.io/assets/images/profile.jpeg">
+    <link rel="canonical" href="https://jimgalvan.github.io/">
+    <title>Jim Galvan — Software Engineer | Backend, Distributed Systems & AI</title>
     <link rel="icon" type="image/x-icon" href="assets/icons/jim.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="assets/style.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css">
-    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Jim Alexsander Galvan",
+            "url": "https://jimgalvan.github.io/",
+            "jobTitle": "Software Engineer",
+            "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "San Diego",
+                "addressRegion": "CA"
+            },
+            "knowsAbout": [
+                "Distributed systems",
+                "Backend engineering",
+                "Agentic AI",
+                "C#",
+                "Java",
+                "Python",
+                "Cloud infrastructure"
+            ],
+            "sameAs": [
+                "https://www.linkedin.com/in/jimalexsandergalvan/",
+                "https://github.com/JimGalvan"
+            ]
+        }
+    </script>
     <script>
         (async function () {
+            if (['localhost', '127.0.0.1'].includes(window.location.hostname)) {
+                return;
+            }
             const script = document.createElement('script');
             script.src = 'https://sessionspyre-clientjs.pages.dev/record.js';
             script.async = true;
             document.head.appendChild(script);
             window.recordConfig = {
-            userId: 'f50dad2f-e721-475c-85c9-6ee3236f0e79',
-            siteId: '3cabde77-9a58-4a85-acc9-ec2c74f1f413',
-            siteKey: '0c92cfa883ebeb5ae403c7bac3717b95c843d66d612e8334474dc3e699ff89ab',
+                userId: 'f50dad2f-e721-475c-85c9-6ee3236f0e79',
+                siteId: '3cabde77-9a58-4a85-acc9-ec2c74f1f413',
+                siteKey: '0c92cfa883ebeb5ae403c7bac3717b95c843d66d612e8334474dc3e699ff89ab',
             };
         })();
     </script>
 </head>
 <body>
-    <!-- Navigation -->
-    <nav class="navbar">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <nav class="navbar" aria-label="Primary navigation">
         <div class="nav-container">
-            <div class="nav-brand">Jim Galvan</div>
-            <button class="nav-toggle" id="nav-toggle">
-                <span></span>
+            <a class="nav-brand" href="#top" aria-label="Jim Galvan, home">
+                <span class="brand-mark" aria-hidden="true">JG</span>
+                <span>Jim Galvan</span>
+            </a>
+            <button class="nav-toggle" id="nav-toggle" type="button" aria-controls="nav-menu" aria-expanded="false" aria-label="Open navigation">
                 <span></span>
                 <span></span>
             </button>
             <div class="nav-menu" id="nav-menu">
                 <a href="#about" class="nav-link">About</a>
+                <a href="#capabilities" class="nav-link">Capabilities</a>
                 <a href="#projects" class="nav-link">Projects</a>
                 <a href="#experience" class="nav-link">Experience</a>
                 <a href="#contact" class="nav-link">Contact</a>
+                <a href="assets/resume/jim-galvan-software-engineer.pdf" class="nav-resume" target="_blank" rel="noopener">Resume <span aria-hidden="true">↗</span></a>
             </div>
         </div>
     </nav>
 
-    <!-- Hero Section -->
-    <section class="hero">
-        <div class="container">
-            <div class="hero-content">
-                <div class="hero-text">
-                    <h1>Jim Galvan</h1>
-                    <h2>Software Engineer - Cloud & Distributed Systems</h2>
-                    <p class="subtitle">Backend & Cloud • Microservices & Event-Driven • .NET & Azure</p>
-                    <p class="description">Designing, building, and operating cloud-native backend systems using C# and .NET • Production microservices, event-driven architectures, and data-intensive APIs</p>
+    <main id="main-content">
+        <section class="hero" id="top">
+            <div class="container hero-grid">
+                <div class="hero-copy">
+                    <p class="eyebrow"><span class="status-dot"></span> Software engineer · San Diego, CA</p>
+                    <h1>Backend systems that stay <span>reliable under pressure.</span></h1>
+                    <p class="hero-role">Backend · Distributed Systems · AI</p>
+                    <p class="hero-description">
+                        I build production software across C#, Java, and Python—from resilient microservices and event-driven workflows to agentic AI products.
+                    </p>
                     <div class="hero-actions">
-                        <a href="#contact" class="btn btn-primary">Get In Touch</a>
-                        <a href="#projects" class="btn btn-secondary">View Projects</a>
+                        <a href="#projects" class="btn btn-primary">Explore my work <span aria-hidden="true">↓</span></a>
+                        <a href="assets/resume/jim-galvan-software-engineer.pdf" class="btn btn-secondary" target="_blank" rel="noopener">View resume <span aria-hidden="true">↗</span></a>
+                    </div>
+                    <ul class="hero-proof" aria-label="Core strengths">
+                        <li>Production microservices</li>
+                        <li>Agentic AI & RAG</li>
+                        <li>Cloud reliability</li>
+                    </ul>
+                </div>
+
+                <div class="system-map" aria-label="A diagram connecting client applications to APIs, messaging, data, and AI services">
+                    <div class="map-header">
+                        <span>system.topology</span>
+                        <span class="map-live"><i></i> operational</span>
+                    </div>
+                    <div class="map-canvas">
+                        <span class="map-label label-in">request</span>
+                        <span class="map-label label-out">response</span>
+                        <div class="map-node node-client">
+                            <span class="node-kicker">CLIENT</span>
+                            <strong>Web / Mobile</strong>
+                        </div>
+                        <div class="map-node node-api">
+                            <span class="node-kicker">EDGE</span>
+                            <strong>REST API</strong>
+                            <small>ASP.NET · Quarkus</small>
+                        </div>
+                        <div class="map-node node-bus">
+                            <span class="node-kicker">ASYNC</span>
+                            <strong>Event Bus</strong>
+                            <small>idempotent flows</small>
+                        </div>
+                        <div class="map-node node-data">
+                            <span class="node-kicker">STATE</span>
+                            <strong>Postgres + Redis</strong>
+                        </div>
+                        <div class="map-node node-ai">
+                            <span class="node-kicker">INTELLIGENCE</span>
+                            <strong>Agent + RAG</strong>
+                            <small>tools · vectors · LLM</small>
+                        </div>
+                        <svg class="map-lines" viewBox="0 0 600 440" preserveAspectRatio="none" aria-hidden="true">
+                            <path d="M115 106 H222" />
+                            <path d="M327 106 H433 V205" />
+                            <path d="M275 155 V254" />
+                            <path d="M327 296 H404" />
+                            <path d="M275 338 V380 H475 V345" />
+                            <circle cx="222" cy="106" r="4" />
+                            <circle cx="433" cy="205" r="4" />
+                            <circle cx="275" cy="254" r="4" />
+                            <circle cx="404" cy="296" r="4" />
+                        </svg>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- About Section -->
-    <section id="about" class="about">
-        <div class="container">
-            <h2 class="section-title">About Me</h2>
-            <div class="about-text">
-                <p>Software Engineer focused on backend systems, distributed architectures, and cloud-native applications using C# and .NET. Currently working at Alphatec Spine, where I design and operate production microservices, REST APIs, and event-driven workflows for medical cloud platforms with a strong focus on reliability, scalability, and observability. My work includes improving distributed system resilience, troubleshooting complex production issues, optimizing backend performance, and contributing to applied AI and computer vision initiatives for automation and quality analysis. I have a strong background in debugging, root-cause analysis, and designing reliable workflows across distributed services using asynchronous messaging and modern cloud infrastructure.</p>
-                <p>Outside of work, I build SaaS products and full-stack applications to stay sharp and explore what's next. I created NexMenus, a restaurant-focused SaaS platform, and have shipped projects spanning real-time systems, session replay, cloud infrastructure, AI integrations, and distributed workflows. I gravitate toward hard backend and infrastructure problems — scalability, concurrency, performance, developer tooling — and I'm consistently studying distributed systems, AI engineering, Rust, game physics, and systems programming.</p>
-            </div>
-        </div>
-    </section>
-
-
-    <!-- Projects Section -->
-    <section id="projects" class="projects">
-        <div class="container">
-            <h2 class="section-title">Projects</h2>
-            <div class="projects-grid">
-                <div class="project-card project-card-featured">
-                    <a href="assets/images/sumo.png" class="glightbox project-img-link">
-                        <img src="assets/images/sumo.png" alt="Multiplayer 3D Car Driving Game" class="project-img" loading="lazy">
-                    </a>
-                    <div class="project-content">
-                        <h3>Sumo Car - Multiplayer 3D Driving Game</h3>
-                        <p>Sumo Car is a real-time multiplayer driving game built with Three.js, Rapier, TypeScript, and a Rust backend. Players drive physics-based cars in a shared 3D environment while their movement is synchronized through WebSockets.</p>
-                        <div class="read-more-content" hidden>
-                            <p>Each game object combines its Three.js mesh with its Rapier physics body, keeping the visual and physical representations together. Cars accelerate through mass- and time-based impulses, while steering uses torque to produce movement that feels physical rather than scripted.</p>
-                            <p>The Rust server uses Tokio to manage concurrent connections and distribute each player's position, rotation, and tire state. It also acts as the shared source of truth for player names, colors, and starting positions.</p>
-                        </div>
-                        <button class="read-more-btn" onclick="toggleReadMore(this)">Read more</button>
-                        <div class="project-tech">
-                            <span class="tag">TypeScript</span>
-                            <span class="tag">Three.js</span>
-                            <span class="tag">Rapier</span>
-                            <span class="tag">WebSockets</span>
-                            <span class="tag">Rust</span>
-                            <span class="tag">Tokio</span>
-                            <span class="tag">3D Physics</span>
-                        </div>
-                        <a href="https://sumo-car.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary project-btn">Play Game</a>
+        <section id="about" class="about-section">
+            <div class="container about-layout">
+                <div class="section-heading">
+                    <p class="eyebrow">Profile</p>
+                    <h2>I work where application code meets production reality.</h2>
+                </div>
+                <div class="about-copy">
+                    <p class="lead">
+                        I’m a software engineer focused on backend systems, distributed architectures, and AI-powered applications. At Alphatec Spine, I design and operate production microservices and APIs for a HIPAA-compliant medical cloud platform.
+                    </p>
+                    <div class="about-columns">
+                        <p>
+                            My day-to-day work includes eliminating race conditions, designing idempotent workflows, investigating failures across service boundaries, and improving API and database performance.
+                        </p>
+                        <p>
+                            Outside of work, I ship SaaS products and real-time applications to explore agent workflows, RAG, MCP, computer vision, WebSockets, and systems programming.
+                        </p>
                     </div>
                 </div>
-                <div class="project-card project-card-featured">
-                    <div class="project-img-wrapper">
-                        <a href="assets/images/projects/ok_screw.png" class="glightbox project-img-link">
-                            <img src="assets/images/projects/ok_screw.png" alt="Surgical Screw Detection" class="project-img" loading="lazy">
+            </div>
+        </section>
+
+        <section id="capabilities" class="capabilities-section">
+            <div class="container">
+                <div class="section-heading split-heading">
+                    <div>
+                        <p class="eyebrow">Technical capabilities</p>
+                        <h2>Tools organized by the problems they solve.</h2>
+                    </div>
+                    <p>Production experience across the application lifecycle, from API contracts and data models to deployment, observability, and incident response.</p>
+                </div>
+                <div class="capability-grid">
+                    <article class="capability-card">
+                        <span class="capability-code">01 / CORE</span>
+                        <h3>Backend & APIs</h3>
+                        <p>Service boundaries, clean contracts, and maintainable application architecture.</p>
+                        <div class="tag-list">
+                            <span>C#</span><span>ASP.NET Core</span><span>Java 21</span><span>Quarkus</span><span>Python</span><span>FastAPI</span><span>REST</span>
+                        </div>
+                    </article>
+                    <article class="capability-card">
+                        <span class="capability-code">02 / SYSTEMS</span>
+                        <h3>Cloud & Distributed Systems</h3>
+                        <p>Reliable asynchronous workflows that tolerate retries, partial failures, and concurrency.</p>
+                        <div class="tag-list">
+                            <span>Microservices</span><span>Azure Service Bus</span><span>Event-driven</span><span>Docker</span><span>Kubernetes</span><span>AWS</span>
+                        </div>
+                    </article>
+                    <article class="capability-card capability-card-accent">
+                        <span class="capability-code">03 / INTELLIGENCE</span>
+                        <h3>AI & Machine Learning</h3>
+                        <p>Source-aware agents, tool-calling systems, and applied computer vision pipelines.</p>
+                        <div class="tag-list">
+                            <span>Agentic AI</span><span>RAG</span><span>MCP</span><span>LLMs</span><span>PyTorch</span><span>YOLOv8</span><span>Computer Vision</span>
+                        </div>
+                    </article>
+                    <article class="capability-card">
+                        <span class="capability-code">04 / OPERATIONS</span>
+                        <h3>Data, Quality & Observability</h3>
+                        <p>Measurable software with fast feedback loops in development and production.</p>
+                        <div class="tag-list">
+                            <span>PostgreSQL</span><span>Redis</span><span>Vector DBs</span><span>Datadog</span><span>Distributed Tracing</span><span>Playwright</span><span>Pytest</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects-section">
+            <div class="container">
+                <div class="section-heading split-heading">
+                    <div>
+                        <p class="eyebrow">Selected work</p>
+                        <h2>Systems I’ve designed and shipped.</h2>
+                    </div>
+                    <p>Each project explores a different systems problem: grounding AI in context, turning conversations into structured data, and synchronizing real-time state.</p>
+                </div>
+
+                <div class="project-stack">
+                    <article class="case-study case-study-backlogr">
+                        <div class="case-visual backlogr-visual" aria-hidden="true">
+                            <div class="visual-toolbar">
+                                <span></span><span></span><span></span>
+                                <code>analysis.run</code>
+                            </div>
+                            <div class="ticket-panel">
+                                <div class="ticket-meta"><span>ISSUE #184</span><i>analyzing</i></div>
+                                <strong>Add role-based exports</strong>
+                                <div class="analysis-line w-80"></div>
+                                <div class="analysis-line w-55"></div>
+                                <div class="analysis-result">
+                                    <span>!</span>
+                                    <p><b>Missing requirement</b>Define access rules for shared reports.</p>
+                                </div>
+                                <div class="analysis-result">
+                                    <span>↳</span>
+                                    <p><b>Relevant implementation</b>permissions/export-policy.ts</p>
+                                </div>
+                            </div>
+                            <div class="context-rail">
+                                <span>ISSUE</span><i></i><span>AGENT</span><i></i><span>RAG</span><i></i><span>CODE</span>
+                            </div>
+                        </div>
+                        <div class="case-content">
+                            <div class="case-topline">
+                                <span class="project-index">01</span>
+                                <span class="project-status"><i></i> Live product</span>
+                            </div>
+                            <p class="project-type">AI-assisted SaaS · Three-service architecture</p>
+                            <h3>Backlogr</h3>
+                            <p class="case-summary">
+                                Helps developers, QA engineers, and product owners refine software tickets before implementation by analyzing issues, comments, screenshots, and indexed source code.
+                            </p>
+                            <dl class="case-details">
+                                <div><dt>Challenge</dt><dd>Surface missing requirements, ambiguous behavior, edge cases, and relevant implementation files before work begins.</dd></div>
+                                <div><dt>Architecture</dt><dd>LLM agent workflows grounded by RAG across a Quarkus API, FastAPI AI service, Angular client, and Redis-backed coordination.</dd></div>
+                                <div><dt>My role</dt><dd>Product design, distributed architecture, agent behavior, retrieval pipeline, full-stack implementation, and deployment.</dd></div>
+                            </dl>
+                            <div class="tag-list project-tags">
+                                <span>Agentic AI</span><span>RAG</span><span>Voyage AI</span><span>ChromaDB</span><span>Quarkus</span><span>FastAPI</span><span>Angular</span><span>Redis</span>
+                            </div>
+                            <a href="https://backlogr.dev/" target="_blank" rel="noopener noreferrer" class="text-link">Visit Backlogr <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </article>
+
+                    <article class="case-study">
+                        <div class="case-visual image-visual">
+                            <a href="assets/images/projects/menu.png" class="glightbox" aria-label="Open a larger NexMenus screenshot">
+                                <img src="assets/images/projects/menu.png" alt="NexMenus menu and storefront interface" loading="lazy">
+                            </a>
+                            <div class="image-overlay">
+                                <span>Conversation</span><i>→</i><span>Agent tools</span><i>→</i><span>Published menu</span>
+                            </div>
+                        </div>
+                        <div class="case-content">
+                            <div class="case-topline">
+                                <span class="project-index">02</span>
+                                <span class="project-status"><i></i> Customer-facing SaaS</span>
+                            </div>
+                            <p class="project-type">AI agent · Tool calling · MCP</p>
+                            <h3>NexMenus</h3>
+                            <p class="case-summary">
+                                Turns conversational business input into structured menu and storefront data, giving food businesses a faster path from an idea to a customer-ready digital presence.
+                            </p>
+                            <dl class="case-details">
+                                <div><dt>Challenge</dt><dd>Convert incomplete, conversational input into a dependable structured menu without hiding important decisions from the user.</dd></div>
+                                <div><dt>Architecture</dt><dd>A Java 21/Quarkus agent orchestrates menu-creation tools, exposes them through MCP, and powers an Angular and TypeScript experience.</dd></div>
+                                <div><dt>My role</dt><dd>Designed and built the product end to end, then worked directly with users to troubleshoot issues and refine the workflows.</dd></div>
+                            </dl>
+                            <div class="tag-list project-tags">
+                                <span>Java 21</span><span>Quarkus</span><span>Agentic AI</span><span>MCP</span><span>Angular</span><span>TypeScript</span><span>PostgreSQL</span><span>AWS</span>
+                            </div>
+                            <a href="https://nexmenus.com/" target="_blank" rel="noopener noreferrer" class="text-link">Visit NexMenus <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </article>
+
+                    <article class="case-study">
+                        <div class="case-visual image-visual">
+                            <a href="assets/images/sumo.png" class="glightbox" aria-label="Open a larger Sumo Car screenshot">
+                                <img src="assets/images/sumo.png" alt="Multiplayer cars driving in the Sumo Car 3D world" loading="lazy">
+                            </a>
+                            <div class="image-overlay">
+                                <span>Browser</span><i>↔</i><span>WebSocket</span><i>↔</i><span>Rust server</span>
+                            </div>
+                        </div>
+                        <div class="case-content">
+                            <div class="case-topline">
+                                <span class="project-index">03</span>
+                                <span class="project-status"><i></i> Live multiplayer game</span>
+                            </div>
+                            <p class="project-type">Real-time systems · 3D physics</p>
+                            <h3>Sumo Car</h3>
+                            <p class="case-summary">
+                                A multiplayer 3D driving game with physical steering, collisions, and a shared world synchronized in real time through a Rust backend.
+                            </p>
+                            <dl class="case-details">
+                                <div><dt>Challenge</dt><dd>Keep independent browser clients synchronized while preserving responsive physics-based vehicle control.</dd></div>
+                                <div><dt>Architecture</dt><dd>Three.js and Rapier run the 3D simulation while a Tokio-based Rust service manages sessions and broadcasts player state over WebSockets.</dd></div>
+                                <div><dt>My role</dt><dd>Built the physics model, multiplayer protocol, concurrent server, shared-world state, and browser experience.</dd></div>
+                            </dl>
+                            <div class="tag-list project-tags">
+                                <span>Rust</span><span>Tokio</span><span>WebSockets</span><span>TypeScript</span><span>Three.js</span><span>Rapier</span>
+                            </div>
+                            <a href="https://sumo-car.vercel.app/" target="_blank" rel="noopener noreferrer" class="text-link">Play Sumo Car <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="more-work">
+                    <div class="more-work-heading">
+                        <p class="eyebrow">Additional work</p>
+                        <h3>Applied machine learning</h3>
+                    </div>
+                    <article class="compact-project">
+                        <a href="assets/images/projects/ok_screw.png" class="glightbox compact-image">
+                            <img src="assets/images/projects/ok_screw.png" alt="Anonymized surgical screw detection result" loading="lazy">
                         </a>
-                        <span class="img-caption">Representative inspection image. Visuals anonymized and simplified.</span>
-                    </div>
-                    <div class="project-content">
-                        <h3>Surgical Screw Detection - Computer Vision Quality-Inspection System</h3>
-                        <p>Developed and deployed a computer vision system for detecting surgical screws in inspection images using YOLOv8, PyTorch, Python, and OpenCV.</p>
-                        <div class="read-more-content" hidden>
-                            <p>The inference pipeline prepares images through contrast normalization, edge enhancement, sharpening, and noise reduction. This produces more consistent visual input across different lighting conditions, camera angles, and image quality levels.</p>
-                            <p>I also created repeatable retraining workflows that use targeted data augmentation to incorporate new image scenarios and production failure cases. Each model update is evaluated against previously learned examples to improve detection without introducing regressions.</p>
+                        <div>
+                            <p class="project-type">Computer vision · Quality inspection</p>
+                            <h3>Surgical Screw Detection</h3>
+                            <p>Production object-detection pipeline using YOLOv8, PyTorch, Python, and OpenCV, with targeted retraining workflows for new failure cases.</p>
+                            <div class="tag-list"><span>YOLOv8</span><span>PyTorch</span><span>OpenCV</span></div>
                         </div>
-                        <button class="read-more-btn" onclick="toggleReadMore(this)">Read more</button>
-                        <div class="project-tech">
-                            <span class="tag">PyTorch</span>
-                            <span class="tag">Deep Learning</span>
-                            <span class="tag">OpenCV</span>
-                            <span class="tag">YOLOv8</span>
-                            <span class="tag">Object Detection</span>
-                            <span class="tag">Python</span>
+                    </article>
+                    <article class="compact-project">
+                        <a href="assets/images/detection.png" class="glightbox compact-image">
+                            <img src="assets/images/detection.png" alt="FoodPhotoEnhancer segmentation and detection interface" loading="lazy">
+                        </a>
+                        <div>
+                            <p class="project-type">Computer vision · Subject selection</p>
+                            <h3>FoodPhotoEnhancer</h3>
+                            <p>AI pipeline combining Grounding DINO and SAM to identify a dish, build a detailed mask, and select the most likely main subject for enhancement.</p>
+                            <div class="tag-list"><span>Grounding DINO</span><span>SAM</span><span>Python</span><span>Docker</span></div>
                         </div>
-                    </div>
-                </div>
-                <div class="project-card project-card-featured">
-                    <a href="assets/images/detection.png" class="glightbox project-img-link">
-                        <img src="assets/images/detection.png" alt="FoodPhotoEnhancer Detection" class="project-img" loading="lazy">
-                    </a>
-                    <div class="project-content">
-                        <h3>FoodPhotoEnhancer - AI Food-Photography Enhancement Pipeline</h3>
-                        <p>FoodPhotoEnhancer is an AI application that identifies the primary dish in a food photo and enhances it automatically.</p>
-                        <div class="read-more-content" hidden>
-                            <p>The application combines Grounding DINO and SAM to locate food-related regions and generate detailed segmentation masks. Instead of treating a meal as one isolated object, the pipeline can associate related elements such as the plate, toppings, sides, and surrounding ingredients.</p>
-                            <p>A weighted scoring algorithm evaluates the detected regions and selects the most likely main subject when several dishes or food items appear in the same image.</p>
-                            <p>The inference environment supports GPU acceleration with PyTorch and can also run on a Raspberry Pi for edge deployments. The application is packaged with Docker and served through a Django backend.</p>
-                            <p><strong>Status:</strong> Private repository; application in development</p>
-                        </div>
-                        <button class="read-more-btn" onclick="toggleReadMore(this)">Read more</button>
-                        <div class="project-tech">
-                            <span class="tag">PyTorch</span>
-                            <span class="tag">Deep Learning</span>
-                            <span class="tag">OpenCV</span>
-                            <span class="tag">Computer Vision</span>
-                            <span class="tag">SAM</span>
-                            <span class="tag">Grounding DINO</span>
-                            <span class="tag">Django</span>
-                            <span class="tag">Docker</span>
-                            <span class="tag">Python</span>
-                            <span class="tag">Raspberry Pi</span>
-                        </div>
-                        <a href="https://foodphotoenhancerweb-production.up.railway.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary project-btn">View Live Demo</a>
-                    </div>
-                </div>
-                <div class="project-card project-card-featured">
-                    <a href="assets/images/projects/menu.png" class="glightbox project-img-link">
-                        <img src="assets/images/projects/menu.png" alt="NexMenus Platform" class="project-img" loading="lazy">
-                    </a>
-                    <div class="project-content">
-                        <h3>NexMenus - Menu and Web-Presence Platform for Food Businesses</h3>
-                        <p>NexMenus is a multi-tenant platform that helps restaurants and other food businesses create, manage, and publish digital menus and business pages.</p>
-                        <div class="read-more-content" hidden>
-                            <p>Businesses can organize menu categories, add item descriptions and photos, customize their branding, generate QR codes, and share mobile-friendly menu pages with customers. The platform also supports printable menus, localized content, and reusable business information across the customer-facing experience.</p>
-                            <p>The backend is built with Java, Quarkus, and PostgreSQL, while the frontend uses Angular and TypeScript. Uploaded images are processed into multiple sizes and stored in AWS S3 so each page can load an appropriate resolution instead of the original full-size file.</p>
-                            <p>The platform also includes Spanish localization, email verification, account onboarding, payment-related workflows, and production error monitoring. Sentry provides visibility into failures and unusual user states that may not appear during local testing.</p>
-                        </div>
-                        <button class="read-more-btn" onclick="toggleReadMore(this)">Read more</button>
-                        <div class="project-tech">
-                            <span class="tag">Java</span>
-                            <span class="tag">PostgreSQL</span>
-                            <span class="tag">AWS S3</span>
-                            <span class="tag">Angular</span>
-                            <span class="tag">TypeScript</span>
-                            <span class="tag">Stripe</span>
-                            <span class="tag">Quarkus</span>
-                            <span class="tag">Sentry</span>
-                        </div>
-                        <a href="https://nexmenus.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary project-btn">View Live</a>
-                    </div>
+                    </article>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Experience Section -->
-    <section id="experience" class="about">
-        <div class="container">
-            <h2 class="section-title">Work Experience</h2>
-            <div class="experience-timeline">
-                <div class="experience-item">
-                    <div class="experience-date">Nov 2023 - Present</div>
-                    <div class="experience-content">
-                        <h3>Software Engineer</h3>
-                        <h4>Alphatec Spine - Carlsbad, California</h4>
-                        <ul>
-                            <li>Design and develop production .NET microservices and RESTful APIs for a medical cloud platform using ASP.NET Core, PostgreSQL, Redis, and Azure services while following Clean Architecture principles and coordinating contracts across frontend, embedded, and mobile teams</li>
-                            <li>Build and maintain event-driven workflows using Azure Service Bus to decouple distributed services, improve scalability and fault tolerance, and support reliable cross-team integrations</li>
-                            <li>Redesigned a distributed workflow spanning three backend services to eliminate race conditions and improve reliability by implementing idempotent operations, resilient error handling, and explicit state transition management, significantly reducing production incidents and inconsistent system states</li>
-                            <li>Troubleshoot and resolve production incidents across distributed systems through structured log analysis in Datadog, root-cause investigation with Application Insights, and deep system-level analysis of asynchronous workflows, service interactions, and failure propagation</li>
-                            <li>Improve API performance and response times by optimizing queries, adding targeted indexes, and implementing Redis
-                            caching for frequently accessed data.</li>
-                            <li>Contribute to frontend development by integrating REST APIs with Vue.js and TypeScript components, ensuring smooth
-data flow between backend services and user-facing features.</li>
-                        </ul>
+        <section id="experience" class="experience-section">
+            <div class="container">
+                <div class="section-heading split-heading">
+                    <div>
+                        <p class="eyebrow">Experience</p>
+                        <h2>Building reliability into every layer.</h2>
                     </div>
+                    <a href="assets/resume/jim-galvan-software-engineer.pdf" class="text-link" target="_blank" rel="noopener">Full resume <span aria-hidden="true">↗</span></a>
                 </div>
-                <div class="experience-item">
-                    <div class="experience-date">Aug 2021 - Nov 2023</div>
-                    <div class="experience-content">
-                        <h3>Software Engineer – DevOps & Automation</h3>
-                        <h4>Ace Parking - San Diego, California</h4>
-                        <ul>
-                            <li>Rebuilt and maintained CI/CD pipelines using Jenkins, Groovy pipeline scripting, Docker, and Ubuntu Linux environments in AWS after inheriting unstable deployment infrastructure with no dedicated DevOps support, improving deployment reliability, automation coverage, and build stability across multiple products</li>
-                            <li>Developed API automation and integration testing workflows using JavaScript and Postman to validate backend endpoints and service integrations</li>
-                            <li>Built and maintained scalable browser automation frameworks using Selenium, Java, JUnit, and Katalon to support large-scale regression testing and reduce manual validation efforts across web applications</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="experience-item">
-                    <div class="experience-date">Jan 2020 - Aug 2021</div>
-                    <div class="experience-content">
-                        <h3>Software Test Development Engineer I</h3>
-                        <h4>Dexcom - San Diego, California</h4>
-                        <ul>
-                            <li>Performed functional and integration testing for BLE and Wi-Fi-enabled glucose monitoring devices and companion mobile applications within a regulated medical device environment</li>
-                            <li>Developed and maintained mobile automation frameworks for iOS and Android applications using Java, JUnit, and Appium to improve regression coverage and reduce manual testing effort</li>
-                            <li>Collaborated closely with software engineers, QA teams, and project managers in Agile/Scrum environments to support feature validation, release readiness, and cross-functional delivery alignment</li>
-                        </ul>
-                    </div>
+                <div class="experience-list">
+                    <article class="experience-item">
+                        <div class="experience-meta">
+                            <span>2023 — Present</span>
+                            <p>Carlsbad, CA</p>
+                        </div>
+                        <div class="experience-content">
+                            <p class="company">Alphatec Spine</p>
+                            <h3>Software Engineer</h3>
+                            <ul>
+                                <li>Design and develop production .NET microservices and REST APIs for a HIPAA-compliant medical cloud platform using ASP.NET Core, PostgreSQL, Redis, and Azure services.</li>
+                                <li>Redesigned a workflow spanning three backend services to eliminate race conditions using idempotent operations, resilient error handling, and explicit state transitions.</li>
+                                <li>Resolve distributed production incidents through Datadog and Application Insights, tracing asynchronous workflows, service interactions, and failure propagation.</li>
+                                <li>Improve API response times through query optimization, targeted indexes, and Redis caching.</li>
+                                <li>Contribute to code reviews and system design, and mentor engineers on backend design, debugging, and reliability practices.</li>
+                            </ul>
+                            <div class="tag-list"><span>.NET</span><span>Azure</span><span>PostgreSQL</span><span>Redis</span><span>Datadog</span><span>Vue.js</span></div>
+                        </div>
+                    </article>
+                    <article class="experience-item">
+                        <div class="experience-meta">
+                            <span>2021 — 2023</span>
+                            <p>San Diego, CA</p>
+                        </div>
+                        <div class="experience-content">
+                            <p class="company">Ace Parking</p>
+                            <h3>Software Engineer — DevOps & Automation</h3>
+                            <ul>
+                                <li>Rebuilt unstable CI/CD infrastructure using Jenkins, Groovy, Docker, Ubuntu Linux, and AWS, improving deployment reliability and build stability across multiple products.</li>
+                                <li>Developed API integration workflows with JavaScript and Postman and scalable browser automation with Selenium, Java, JUnit, and Katalon.</li>
+                            </ul>
+                            <div class="tag-list"><span>Jenkins</span><span>Docker</span><span>AWS</span><span>Java</span><span>Selenium</span><span>Postman</span></div>
+                        </div>
+                    </article>
+                    <article class="experience-item">
+                        <div class="experience-meta">
+                            <span>2020 — 2021</span>
+                            <p>San Diego, CA</p>
+                        </div>
+                        <div class="experience-content">
+                            <p class="company">Dexcom</p>
+                            <h3>Software Test Development Engineer I</h3>
+                            <ul>
+                                <li>Tested BLE and Wi-Fi glucose-monitoring devices and companion mobile applications in a regulated medical-device environment.</li>
+                                <li>Developed iOS and Android automation frameworks using Java, JUnit, and Appium to expand regression coverage.</li>
+                            </ul>
+                            <div class="tag-list"><span>Java</span><span>Appium</span><span>JUnit</span><span>iOS</span><span>Android</span><span>BLE</span></div>
+                        </div>
+                    </article>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-
-    <!-- Contact Section -->
-    <section id="contact" class="contact">
-        <div class="container">
-            <h2 class="section-title">Get In Touch</h2>
-            <form class="contact-form" id="contact-form">
-                <div class="form-group">
-                    <label for="name">Name</label>
-                    <input type="text" id="name" name="user_name" required>
+        <section class="credentials-section" aria-labelledby="credentials-title">
+            <div class="container credentials-grid">
+                <div>
+                    <p class="eyebrow">Foundation</p>
+                    <h2 id="credentials-title">Education & credentials</h2>
                 </div>
-                <div class="form-group">
-                    <label for="email">Email</label>
-                    <input type="email" id="email" name="user_email" required>
-                </div>
-                <div class="form-group">
-                    <label for="message">Message</label>
-                    <textarea id="message" name="message" rows="5" required></textarea>
-                </div>
-                <button type="submit" class="btn btn-primary">Send Message</button>
-            </form>
-            <div class="contact-info">
-                <div class="contact-item">
-                    <strong>Location:</strong> San Diego, California
-                </div>
-                <div class="contact-item">
-                    <strong>Email:</strong> jimmy-galvan@live.com.mx
-                </div>
-                <div class="contact-item">
-                    <strong>Phone:</strong> (619) 717-4813
-                </div>
-                <div class="social-links">
-                    <a href="https://www.linkedin.com/in/jimalexsandergalvan/" target="_blank">LinkedIn</a>
-                    <a href="https://github.com/JimGalvan" target="_blank">GitHub</a>
-                    <a href="https://leetcode.com/u/jimmy-galvan/" target="_blank">LeetCode</a>
-                </div>
+                <article class="credential">
+                    <span>2019 — 2020</span>
+                    <h3>Computer Software Engineering</h3>
+                    <p>Java Programming · UC San Diego Extended Studies</p>
+                </article>
+                <article class="credential">
+                    <span>2024</span>
+                    <h3>AWS Cloud Technical Essentials</h3>
+                    <p>AWS · Coursera</p>
+                    <a href="https://www.coursera.org/account/accomplishments/verify/EB47WCVR972T" target="_blank" rel="noopener noreferrer" class="text-link">Verify credential <span aria-hidden="true">↗</span></a>
+                </article>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Footer -->
+        <section id="contact" class="contact-section">
+            <div class="container contact-grid">
+                <div class="contact-intro">
+                    <p class="eyebrow">Contact</p>
+                    <h2>Let’s build something dependable.</h2>
+                    <p>If you’re working on backend platforms, distributed systems, or applied AI, I’d like to hear about it.</p>
+                    <div class="contact-direct">
+                        <a href="mailto:jimmy-galvan@live.com.mx">jimmy-galvan@live.com.mx</a>
+                        <span>San Diego, California</span>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/jimalexsandergalvan/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+                        <a href="https://github.com/JimGalvan" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+                        <a href="https://leetcode.com/u/jimmy-galvan/" target="_blank" rel="noopener noreferrer">LeetCode <span aria-hidden="true">↗</span></a>
+                    </div>
+                </div>
+                <form class="contact-form" id="contact-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="user_name" autocomplete="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="user_email" autocomplete="email" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">What are you working on?</label>
+                        <textarea id="message" name="message" rows="6" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send message <span aria-hidden="true">→</span></button>
+                    <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
     <footer class="footer">
-        <div class="container">
-            <p>&copy; 2026 Jim Galvan. All rights reserved.</p>
+        <div class="container footer-content">
+            <p>© 2026 Jim Galvan</p>
+            <p>Built for clarity. Engineered for resilience.</p>
+            <a href="#top">Back to top ↑</a>
         </div>
     </footer>
 
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
     <script>
-        function toggleReadMore(btn) {
-            const content = btn.previousElementSibling;
-            const expanded = !content.hidden;
-            content.hidden = expanded;
-            btn.textContent = expanded ? 'Read more' : 'Read less';
-        }
+        const navToggle = document.getElementById('nav-toggle');
+        const navMenu = document.getElementById('nav-menu');
 
-        // Simple navigation toggle
-        document.getElementById('nav-toggle').addEventListener('click', function() {
-            document.getElementById('nav-menu').classList.toggle('active');
+        navToggle.addEventListener('click', function () {
+            const isOpen = navMenu.classList.toggle('active');
+            navToggle.setAttribute('aria-expanded', String(isOpen));
+            navToggle.setAttribute('aria-label', isOpen ? 'Close navigation' : 'Open navigation');
         });
 
-        // Smooth scrolling
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                const target = document.querySelector(this.getAttribute('href'));
-                if (target) {
-                    target.scrollIntoView({ behavior: 'smooth' });
-                }
+        document.querySelectorAll('.nav-menu a').forEach(function (link) {
+            link.addEventListener('click', function () {
+                navMenu.classList.remove('active');
+                navToggle.setAttribute('aria-expanded', 'false');
+                navToggle.setAttribute('aria-label', 'Open navigation');
             });
         });
 
-        // Contact form handling
-        document.getElementById('contact-form').addEventListener('submit', function(e) {
-            e.preventDefault();
-            
-            emailjs.sendForm('service_hx1ppkx', 'template_hug3nlk', this, 'OrQ-AWyuUO-A99v7V')
-                .then(function() {
-                    alert('Message sent successfully!');
-                    document.getElementById('contact-form').reset();
-                }, function(error) {
-                    alert('Failed to send message. Please try again.');
-                    console.log(error);
-                });
-        });
+        if (window.GLightbox) {
+            GLightbox({ selector: '.glightbox' });
+        }
 
-        // Initialize EmailJS
-        emailjs.init('OrQ-AWyuUO-A99v7V');
-    </script>
-    <script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
-    <script>
-        const lightbox = GLightbox({ selector: '.glightbox' });
+        if (window.emailjs) {
+            emailjs.init('OrQ-AWyuUO-A99v7V');
+            document.getElementById('contact-form').addEventListener('submit', function (event) {
+                event.preventDefault();
+                const form = this;
+                const status = document.getElementById('form-status');
+                const submitButton = form.querySelector('button[type="submit"]');
+
+                status.textContent = 'Sending…';
+                submitButton.disabled = true;
+
+                emailjs.sendForm('service_hx1ppkx', 'template_hug3nlk', form)
+                    .then(function () {
+                        status.textContent = 'Message sent. I’ll get back to you soon.';
+                        form.reset();
+                    })
+                    .catch(function () {
+                        status.textContent = 'The message could not be sent. Email me directly instead.';
+                    })
+                    .finally(function () {
+                        submitButton.disabled = false;
+                    });
+            });
+        }
     </script>
 </body>
 </html>
