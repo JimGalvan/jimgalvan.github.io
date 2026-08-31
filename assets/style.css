@@ -168,8 +168,7 @@ a {
     gap: 28px;
 }
 
-.nav-link,
-.nav-resume {
+.nav-link {
     color: var(--muted);
     font-family: var(--mono);
     font-size: 12px;
@@ -181,18 +180,6 @@ a {
 
 .nav-link:hover {
     color: var(--text);
-}
-
-.nav-resume {
-    padding: 9px 13px;
-    border: 1px solid var(--line);
-    border-radius: 8px;
-    color: var(--text);
-}
-
-.nav-resume:hover {
-    border-color: var(--orange);
-    color: var(--orange-soft);
 }
 
 .nav-toggle {
@@ -1295,7 +1282,7 @@ section {
     display: grid;
     grid-template-columns: 0.7fr 1fr 1fr;
     gap: 28px;
-    align-items: start;
+    align-items: stretch;
 }
 
 .credentials-section h2 {
@@ -1303,6 +1290,7 @@ section {
 }
 
 .credential {
+    height: 100%;
     min-height: 220px;
     padding: 30px;
     border: 1px solid var(--line);
@@ -1561,11 +1549,6 @@ section {
     .nav-link {
         padding: 15px 4px;
         border-bottom: 1px solid rgba(42, 57, 69, 0.55);
-    }
-
-    .nav-resume {
-        margin-top: 16px;
-        text-align: center;
     }
 
     .hero {
