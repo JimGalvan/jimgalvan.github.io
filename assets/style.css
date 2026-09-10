@@ -758,6 +758,27 @@ section {
     font-size: 11px;
 }
 
+.case-topline-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 12px;
+}
+
+.project-badge {
+    padding: 5px 10px;
+    border: 1px solid rgba(255, 122, 69, 0.35);
+    border-radius: 999px;
+    background: rgba(255, 122, 69, 0.08);
+    color: var(--orange-soft);
+    font-family: var(--mono);
+    font-size: 9px;
+    letter-spacing: 0.05em;
+    line-height: 1.2;
+    text-transform: uppercase;
+}
+
 .project-status {
     display: inline-flex;
     align-items: center;
@@ -843,6 +864,13 @@ section {
 .text-link:hover {
     border-color: var(--orange);
     color: var(--orange-soft);
+}
+
+.case-links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px 26px;
 }
 
 .backlogr-visual {
