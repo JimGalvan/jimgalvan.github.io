@@ -237,6 +237,46 @@
 
                 <div class="project-stack">
                     <article class="case-study">
+                        <div class="case-visual sayvero-visual" aria-hidden="true">
+                            <div class="pattern-card-mock">
+                                <div class="pattern-card-meta"><span>THIS WEEK</span><i>×4</i></div>
+                                <p class="pattern-category">Unnatural collocation</p>
+                                <strong><s>make groceries</s> go grocery shopping</strong>
+                                <div class="pattern-quote">
+                                    <p>“I made groceries after work.”</p>
+                                    <p><b>“I went grocery shopping after work.”</b></p>
+                                </div>
+                            </div>
+                            <div class="context-rail">
+                                <span>BEE</span><i></i><span>FILTER</span><i></i><span>COACH</span><i></i><span>PATTERNS</span>
+                            </div>
+                        </div>
+                        <div class="case-content">
+                            <div class="case-topline">
+                                <span class="project-index">01</span>
+                                <div class="case-topline-meta">
+                                    <span class="project-badge">Amazon Developer Hackathon 2026</span>
+                                    <span class="project-status project-status-upcoming"><i></i> Coming soon</span>
+                                </div>
+                            </div>
+                            <p class="project-type">Wearable AI · Language coaching</p>
+                            <h3>Sayvero</h3>
+                            <p class="case-summary">
+                                An American English coach that learns from how you actually talk. Sayvero listens to your everyday conversations through a Bee wearable, catches the phrases a native speaker wouldn’t use, and groups them into the habits you repeat most. Each week you get a short list of patterns to practice.
+                            </p>
+                            <dl class="case-details">
+                                <div><dt>Challenge</dt><dd>Spoken transcripts are messy. A coach that flags every stutter, restart, or transcription slip is useless, so the system has to tell real learner mistakes apart from normal speech.</dd></div>
+                                <div><dt>Architecture</dt><dd>Live Bee utterances stream into an async pipeline. A fast agent drops filler and noise, a coaching agent returns structured findings, and a scheduled deep agent groups findings by the underlying mistake, so “make groceries” and “made groceries” count as one habit.</dd></div>
+                                <div><dt>Clients</dt><dd>A FastAPI backend serves a JSON API to an Expo React Native app that shows this week’s patterns sorted by frequency or recency.</dd></div>
+                                <div><dt>Hackathon</dt><dd>Building for the Bee wearable AI track of the Amazon Developer Hackathon 2026.</dd></div>
+                            </dl>
+                            <div class="tag-list project-tags">
+                                <span>Bee</span><span>Wearable AI</span><span>LangGraph</span><span>Deep Agents</span><span>Structured Output</span><span>FastAPI</span><span>React Native</span><span>Expo</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="case-study">
                         <div class="case-visual tabvio-visual" aria-hidden="true">
                             <div class="tabvio-window">
                                 <div class="tabvio-toolbar">
@@ -270,7 +310,7 @@
                         </div>
                         <div class="case-content">
                             <div class="case-topline">
-                                <span class="project-index">01</span>
+                                <span class="project-index">02</span>
                                 <span class="project-status"><i></i> Live demo</span>
                             </div>
                             <p class="project-type">Agentic engineering · Browser execution</p>
@@ -319,7 +359,7 @@
                         </div>
                         <div class="case-content">
                             <div class="case-topline">
-                                <span class="project-index">02</span>
+                                <span class="project-index">03</span>
                                 <div class="case-topline-meta">
                                     <span class="project-badge">OpenAI Build Week 2026</span>
                                     <span class="project-status"><i></i> Live product</span>
@@ -357,7 +397,7 @@
                         </div>
                         <div class="case-content">
                             <div class="case-topline">
-                                <span class="project-index">03</span>
+                                <span class="project-index">04</span>
                                 <span class="project-status"><i></i> Customer-facing SaaS</span>
                             </div>
                             <p class="project-type">Conversational AI agent · Tool execution · MCP</p>
@@ -388,7 +428,7 @@
                         </div>
                         <div class="case-content">
                             <div class="case-topline">
-                                <span class="project-index">04</span>
+                                <span class="project-index">05</span>
                                 <span class="project-status"><i></i> Live multiplayer game</span>
                             </div>
                             <p class="project-type">Real-time systems · 3D physics</p>
