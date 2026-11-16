@@ -14,6 +14,7 @@
     --mono: "IBM Plex Mono", monospace;
     --max-width: 1180px;
     --radius: 18px;
+    color-scheme: dark;
 }
 
 * {
@@ -25,6 +26,7 @@
 html {
     scroll-behavior: smooth;
     scroll-padding-top: 88px;
+    scrollbar-color: var(--line) var(--ink);
 }
 
 body {
@@ -76,6 +78,13 @@ a {
 img {
     display: block;
     max-width: 100%;
+    height: auto;
+}
+
+h1,
+h2,
+h3 {
+    text-wrap: balance;
 }
 
 button,
@@ -240,7 +249,6 @@ section {
     height: 7px;
     border-radius: 50%;
     background: var(--teal);
-    box-shadow: 0 0 0 5px rgba(101, 209, 193, 0.1);
 }
 
 .hero h1 {
@@ -248,7 +256,7 @@ section {
     font-family: var(--display);
     font-size: clamp(52px, 6vw, 82px);
     font-weight: 600;
-    letter-spacing: -0.055em;
+    letter-spacing: -0.04em;
     line-height: 0.98;
 }
 
@@ -326,7 +334,7 @@ section {
     margin-top: 34px;
     color: var(--muted);
     font-family: var(--mono);
-    font-size: 11px;
+    font-size: 12px;
     list-style: none;
 }
 
@@ -346,14 +354,13 @@ section {
 
 .map-header {
     display: flex;
-    min-height: 48px;
     align-items: center;
     justify-content: space-between;
-    padding: 0 16px;
+    padding: 15px 16px;
     border-bottom: 1px solid var(--line);
     color: var(--muted);
     font-family: var(--mono);
-    font-size: 10px;
+    font-size: 11px;
     letter-spacing: 0.06em;
 }
 
@@ -371,12 +378,12 @@ section {
     height: 6px;
     border-radius: 50%;
     background: var(--teal);
-    box-shadow: 0 0 8px rgba(101, 209, 193, 0.55);
 }
 
 .map-canvas {
     position: relative;
     height: 440px;
+    container-type: inline-size;
     background:
         radial-gradient(circle at 50% 42%, rgba(101, 209, 193, 0.055), transparent 34%),
         linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
@@ -419,41 +426,41 @@ section {
     margin-top: 3px;
     color: var(--muted);
     font-family: var(--mono);
-    font-size: 8px;
+    font-size: 12px;
 }
 
 .node-kicker {
     margin-bottom: 4px;
     color: var(--orange);
     font-family: var(--mono);
-    font-size: 8px;
+    font-size: 11px;
     letter-spacing: 0.09em;
 }
 
 .node-client {
-    top: 58px;
+    top: 44px;
     left: 24px;
 }
 
 .node-api {
-    top: 58px;
+    top: 44px;
     left: 43%;
     border-color: rgba(255, 122, 69, 0.55);
 }
 
 .node-bus {
-    top: 204px;
+    top: 170px;
     right: 20px;
 }
 
 .node-data {
-    bottom: 46px;
-    left: 38%;
+    bottom: 42px;
+    left: 24px;
 }
 
 .node-ai {
     right: 20px;
-    bottom: 92px;
+    bottom: 32px;
     border-color: rgba(101, 209, 193, 0.5);
 }
 
@@ -480,38 +487,32 @@ section {
 .map-label {
     position: absolute;
     z-index: 3;
-    color: #637582;
+    color: #8a9aa6;
     font-family: var(--mono);
-    font-size: 8px;
+    font-size: 11px;
 }
 
 .label-in {
-    top: 84px;
-    left: 30%;
+    top: 43px;
+    left: calc(43% - 62px);
 }
 
 .label-out {
-    top: 132px;
-    left: 49%;
+    top: 70px;
+    left: calc(43% - 62px);
 }
 
-.about-section,
-.capabilities-section,
+@container (max-width: 500px) {
+    .map-label {
+        display: none;
+    }
+}
+
 .projects-section,
 .experience-section,
 .credentials-section,
 .contact-section {
     padding: 104px 0;
-}
-
-.about-section {
-    background: var(--ink-soft);
-}
-
-.about-layout {
-    display: grid;
-    grid-template-columns: 0.82fr 1.18fr;
-    gap: clamp(50px, 8vw, 120px);
 }
 
 .section-heading h2,
@@ -525,21 +526,6 @@ section {
     line-height: 1.08;
 }
 
-.about-copy .lead {
-    color: var(--text);
-    font-size: clamp(20px, 2vw, 25px);
-    letter-spacing: -0.015em;
-    line-height: 1.55;
-}
-
-.about-columns {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 32px;
-    margin-top: 34px;
-}
-
-.about-columns p,
 .split-heading > p {
     color: var(--muted);
     font-size: 15px;
@@ -651,11 +637,6 @@ section {
     max-width: 680px;
 }
 
-.case-details.award-facts dt {
-    padding-top: 2px;
-    font-size: 11px;
-}
-
 .case-details.award-facts dd {
     font-size: 14px;
 }
@@ -695,7 +676,7 @@ section {
     align-content: space-between;
     gap: 22px;
     padding-left: 22px;
-    border-left: 2px solid var(--orange);
+    border-left: 1px solid var(--orange);
 }
 
 .award-quote blockquote {
@@ -749,53 +730,6 @@ section {
     color: var(--orange-soft);
 }
 
-.capabilities-section {
-    background: #0d141b;
-}
-
-.capability-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    border-top: 1px solid var(--line);
-    border-left: 1px solid var(--line);
-}
-
-.capability-card {
-    min-height: 330px;
-    padding: clamp(28px, 4vw, 48px);
-    border-right: 1px solid var(--line);
-    border-bottom: 1px solid var(--line);
-    background: rgba(20, 31, 41, 0.42);
-}
-
-.capability-card-accent {
-    background:
-        linear-gradient(135deg, rgba(101, 209, 193, 0.07), transparent 50%),
-        rgba(20, 31, 41, 0.6);
-}
-
-.capability-code {
-    color: var(--orange);
-    font-family: var(--mono);
-    font-size: 10px;
-    letter-spacing: 0.08em;
-}
-
-.capability-card h3 {
-    margin-top: 42px;
-    font-family: var(--display);
-    font-size: 27px;
-    font-weight: 600;
-    letter-spacing: -0.025em;
-}
-
-.capability-card > p {
-    max-width: 480px;
-    margin-top: 12px;
-    color: var(--muted);
-    font-size: 14px;
-}
-
 .tag-list {
     display: flex;
     flex-wrap: wrap;
@@ -810,7 +744,7 @@ section {
     background: rgba(11, 17, 23, 0.42);
     color: #b8c3cb;
     font-family: var(--mono);
-    font-size: 10px;
+    font-size: 11px;
     line-height: 1.2;
 }
 
@@ -914,14 +848,15 @@ section {
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 12px;
+    flex-wrap: wrap;
+    gap: 4px 12px;
     padding: 11px 14px;
     border: 1px solid rgba(255, 255, 255, 0.14);
     border-radius: 8px;
     background: rgba(11, 17, 23, 0.78);
     color: var(--text);
     font-family: var(--mono);
-    font-size: 9px;
+    font-size: 11px;
     backdrop-filter: blur(10px);
 }
 
@@ -944,7 +879,7 @@ section {
 }
 
 .project-index {
-    color: #536571;
+    color: var(--muted);
     font-family: var(--mono);
     font-size: 11px;
 }
@@ -964,7 +899,7 @@ section {
     background: rgba(255, 122, 69, 0.08);
     color: var(--orange-soft);
     font-family: var(--mono);
-    font-size: 9px;
+    font-size: 11px;
     letter-spacing: 0.05em;
     line-height: 1.2;
     text-transform: uppercase;
@@ -976,7 +911,7 @@ section {
     gap: 8px;
     color: var(--muted);
     font-family: var(--mono);
-    font-size: 9px;
+    font-size: 11px;
     letter-spacing: 0.05em;
     text-transform: uppercase;
 }
@@ -984,7 +919,7 @@ section {
 .project-type {
     color: var(--orange-soft);
     font-family: var(--mono);
-    font-size: 10px;
+    font-size: 11px;
     letter-spacing: 0.075em;
     line-height: 1.5;
     text-transform: uppercase;
@@ -995,7 +930,7 @@ section {
     font-family: var(--display);
     font-size: clamp(36px, 4vw, 52px);
     font-weight: 600;
-    letter-spacing: -0.045em;
+    letter-spacing: -0.04em;
     line-height: 1;
 }
 
@@ -1014,7 +949,7 @@ section {
 
 .case-details > div {
     display: grid;
-    grid-template-columns: 88px 1fr;
+    grid-template-columns: 104px 1fr;
     gap: 18px;
     padding-top: 15px;
     border-top: 1px solid rgba(42, 57, 69, 0.76);
@@ -1023,8 +958,9 @@ section {
 .case-details dt {
     color: var(--teal);
     font-family: var(--mono);
-    font-size: 9px;
+    font-size: 11px;
     letter-spacing: 0.06em;
+    line-height: 1.9;
     text-transform: uppercase;
 }
 
@@ -1096,7 +1032,7 @@ section {
     border: 1px solid #3a4b57;
     border-radius: 13px;
     background: #0c141b;
-    box-shadow: 0 28px 70px rgba(0, 0, 0, 0.4);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.45);
 }
 
 .tabvio-toolbar {
@@ -1108,7 +1044,7 @@ section {
     border-bottom: 1px solid #283946;
     color: #6f828f;
     font-family: var(--mono);
-    font-size: 7px;
+    font-size: 11px;
     letter-spacing: 0.04em;
     text-transform: uppercase;
 }
@@ -1147,12 +1083,11 @@ section {
     height: 5px;
     border-radius: 50%;
     background: var(--teal);
-    box-shadow: 0 0 0 4px rgba(101, 209, 193, 0.1);
 }
 
 .tabvio-body {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) 126px;
+    grid-template-columns: minmax(0, 1fr) 168px;
     min-height: 280px;
 }
 
@@ -1165,9 +1100,9 @@ section {
 .tabvio-ledger > span {
     display: block;
     margin-bottom: 14px;
-    color: #718693;
+    color: #8a9aa6;
     font-family: var(--mono);
-    font-size: 7px;
+    font-size: 11px;
     letter-spacing: 0.08em;
     text-transform: uppercase;
 }
@@ -1186,9 +1121,9 @@ section {
 }
 
 .tabvio-page small {
-    color: #7b8d97;
+    color: #4f6270;
     font-family: var(--mono);
-    font-size: 7px;
+    font-size: 11px;
     text-transform: uppercase;
 }
 
@@ -1227,14 +1162,14 @@ section {
     border-top: 1px solid #273640;
     color: #aebbc3;
     font-family: var(--mono);
-    font-size: 7px;
+    font-size: 11px;
     line-height: 1.5;
 }
 
 .tabvio-ledger i {
     width: 5px;
     height: 5px;
-    margin-top: 3px;
+    margin-top: 6px;
     border-radius: 50%;
     background: var(--teal);
 }
@@ -1252,7 +1187,7 @@ section {
     border-top: 1px solid #283946;
     color: #718693;
     font-family: var(--mono);
-    font-size: 8px;
+    font-size: 11px;
 }
 
 .tabvio-follow-up > span {
@@ -1263,8 +1198,8 @@ section {
     padding: 5px 8px;
     border-radius: 4px;
     background: var(--orange);
-    color: #fff;
-    font-size: 7px;
+    color: #17100d;
+    font-size: 11px;
     font-weight: 600;
     letter-spacing: 0.06em;
     text-transform: uppercase;
@@ -1297,7 +1232,7 @@ section {
     margin-left: auto;
     color: var(--muted);
     font-family: var(--mono);
-    font-size: 9px;
+    font-size: 11px;
 }
 
 .ticket-panel {
@@ -1308,7 +1243,7 @@ section {
     border: 1px solid #344652;
     border-radius: 12px;
     background: rgba(16, 25, 34, 0.94);
-    box-shadow: 0 28px 70px rgba(0, 0, 0, 0.35);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.42);
 }
 
 .ticket-meta {
@@ -1316,7 +1251,7 @@ section {
     justify-content: space-between;
     color: var(--muted);
     font-family: var(--mono);
-    font-size: 8px;
+    font-size: 11px;
 }
 
 .ticket-meta i {
@@ -1372,7 +1307,7 @@ section {
 .analysis-result p {
     color: var(--muted);
     font-family: var(--mono);
-    font-size: 8px;
+    font-size: 11px;
     line-height: 1.55;
 }
 
@@ -1391,9 +1326,9 @@ section {
     display: flex;
     align-items: center;
     justify-content: center;
-    color: #71828e;
+    color: #8a99a5;
     font-family: var(--mono);
-    font-size: 7px;
+    font-size: 11px;
 }
 
 .context-rail i {
@@ -1424,7 +1359,7 @@ section {
     border: 1px solid #344652;
     border-radius: 16px;
     background: rgba(20, 31, 41, 0.94);
-    box-shadow: 0 28px 70px rgba(0, 0, 0, 0.36);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.42);
 }
 
 .pattern-card-meta {
@@ -1432,7 +1367,7 @@ section {
     justify-content: space-between;
     color: var(--muted);
     font-family: var(--mono);
-    font-size: 8px;
+    font-size: 11px;
 }
 
 .pattern-card-meta i {
@@ -1447,7 +1382,7 @@ section {
     margin-top: 18px;
     color: var(--orange-soft);
     font-family: var(--mono);
-    font-size: 8px;
+    font-size: 11px;
     letter-spacing: 0.06em;
     text-transform: uppercase;
 }
@@ -1463,15 +1398,15 @@ section {
 
 .pattern-card-mock s {
     display: block;
-    color: #71828e;
+    color: #8a99a5;
     font-weight: 400;
 }
 
 .pattern-quote {
     margin-top: 18px;
     padding: 12px 14px;
-    border-left: 2px solid var(--orange);
-    border-radius: 0 8px 8px 0;
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    border-radius: 8px;
     background: rgba(255, 255, 255, 0.03);
 }
 
@@ -1488,7 +1423,6 @@ section {
 
 .project-status-upcoming i {
     background: var(--orange);
-    box-shadow: 0 0 8px rgba(255, 122, 69, 0.55);
 }
 
 .more-work {
@@ -1556,6 +1490,10 @@ section {
     background: var(--ink-soft);
 }
 
+.experience-label {
+    margin-bottom: 28px;
+}
+
 .experience-list {
     border-top: 1px solid var(--line);
 }
@@ -1572,7 +1510,7 @@ section {
 .credential > span {
     color: var(--orange-soft);
     font-family: var(--mono);
-    font-size: 11px;
+    font-size: 12px;
     letter-spacing: 0.04em;
 }
 
@@ -1707,7 +1645,7 @@ section {
 .social-links a {
     color: var(--text);
     font-family: var(--mono);
-    font-size: 11px;
+    font-size: 12px;
     text-decoration: none;
 }
 
@@ -1737,7 +1675,7 @@ section {
     margin-bottom: 8px;
     color: #c6d0d7;
     font-family: var(--mono);
-    font-size: 10px;
+    font-size: 11px;
     letter-spacing: 0.06em;
     text-transform: uppercase;
 }
@@ -1749,6 +1687,7 @@ section {
     border-radius: 8px;
     background: #0d151c;
     color: var(--text);
+    caret-color: var(--orange);
     transition: border-color 180ms ease, box-shadow 180ms ease;
 }
 
@@ -1798,7 +1737,7 @@ section {
     gap: 20px;
     color: #71808a;
     font-family: var(--mono);
-    font-size: 10px;
+    font-size: 11px;
 }
 
 .footer a {
@@ -1900,8 +1839,6 @@ section {
         padding: 126px 0 78px;
     }
 
-    .about-section,
-    .capabilities-section,
     .projects-section,
     .experience-section,
     .credentials-section,
@@ -1909,7 +1846,6 @@ section {
         padding: 78px 0;
     }
 
-    .about-layout,
     .contact-grid {
         grid-template-columns: 1fr;
         gap: 44px;
@@ -1942,10 +1878,6 @@ section {
         margin-bottom: 40px;
     }
 
-    .capability-card {
-        min-height: 300px;
-    }
-
     .experience-item {
         grid-template-columns: 1fr;
         gap: 24px;
@@ -1975,22 +1907,10 @@ section {
         display: none;
     }
 
-    .about-columns,
-    .capability-grid,
     .more-work,
     .credentials-grid,
     .form-row {
         grid-template-columns: 1fr;
-    }
-
-    .capability-card {
-        min-height: auto;
-        padding: 28px 24px;
-    }
-
-    .capability-card h3 {
-        margin-top: 28px;
-        font-size: 24px;
     }
 
     .case-visual {
@@ -2028,7 +1948,7 @@ section {
     }
 
     .tabvio-body {
-        grid-template-columns: minmax(0, 1fr) 92px;
+        grid-template-columns: minmax(0, 1fr) 124px;
     }
 
     .tabvio-screen {
