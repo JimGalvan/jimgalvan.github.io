@@ -1,0 +1,26 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "hero-eyebrow-chip",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-11-16T07:13:03.100Z",
+        "reason": "User confirmed: keep the small labels above headings, they are a site-wide pattern"
+      },
+      {
+        "rule": "kicker-above-heading",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-11-16T07:13:03.394Z",
+        "reason": "User confirmed: keep the small labels above headings, they are a site-wide pattern"
+      }
+    ]
+  }
+}
