@@ -175,245 +175,114 @@
                     <p>A few things I’ve built, from AI tools to a multiplayer game. Most of the code is on GitHub.</p>
                 </div>
 
-                <div class="project-stack">
-                    <article class="case-study case-study-backlogr">
-                        <div class="case-visual backlogr-visual" aria-hidden="true">
-                            <div class="visual-toolbar">
-                                <span></span><span></span><span></span>
-                                <code>analysis.run</code>
-                            </div>
-                            <div class="ticket-panel">
-                                <div class="ticket-meta"><span>ISSUE #184</span><i>analyzing</i></div>
-                                <strong>Add role-based exports</strong>
-                                <div class="analysis-line w-80"></div>
-                                <div class="analysis-line w-55"></div>
-                                <div class="analysis-result">
-                                    <span>!</span>
-                                    <p><b>Missing requirement</b>Define access rules for shared reports.</p>
-                                </div>
-                                <div class="analysis-result">
-                                    <span>↳</span>
-                                    <p><b>Relevant implementation</b>permissions/export-policy.ts</p>
-                                </div>
-                            </div>
-                            <div class="context-rail">
-                                <span>ISSUE</span><i></i><span>AGENT</span><i></i><span>RAG</span><i></i><span>CODE</span>
-                            </div>
-                        </div>
-                        <div class="case-content">
-                            <div class="case-topline">
-                                <span class="project-index">01</span>
-                                <span class="project-status"><i></i> Open source</span>
-                            </div>
-                            <p class="project-type">AI-assisted SaaS · Three-service architecture</p>
-                            <h3>Backlogr</h3>
-                            <p class="case-summary">
-                                Helps developers, QA engineers, and product owners refine software tickets before implementation by analyzing issues, comments, screenshots, and indexed source code.
-                            </p>
+                <div class="project-grid">
+                    <article class="project-card">
+                        <p class="project-type">AI tools · Open source</p>
+                        <h3>Backlogr</h3>
+                        <p class="case-summary">Finds missing requirements, edge cases, and relevant code in GitHub issues before work starts, using RAG over the indexed repo.</p>
+                        <details class="project-more">
+                            <summary>How it works</summary>
                             <dl class="case-details">
-                                <div><dt>Challenge</dt><dd>Surface missing requirements, ambiguous behavior, edge cases, and relevant implementation files before work begins.</dd></div>
                                 <div><dt>Architecture</dt><dd>LLM agent workflows grounded by RAG across a Quarkus API, FastAPI AI service, Angular client, and Redis-backed coordination.</dd></div>
                                 <div><dt>My role</dt><dd>Product design, distributed architecture, agent behavior, retrieval pipeline, full-stack implementation, and deployment.</dd></div>
                                 <div><dt>Delivery</dt><dd>Took it from early experiments to a deployed MVP integrated with GitHub Issues.</dd></div>
                             </dl>
-                            <div class="tag-list project-tags">
-                                <span>Agentic AI</span><span>RAG</span><span>Voyage AI</span><span>ChromaDB</span><span>Quarkus</span><span>FastAPI</span><span>Angular</span><span>Redis</span>
-                            </div>
-                            <div class="case-links">
-                                <a href="https://github.com/JimGalvan/BacklogrAPI" target="_blank" rel="noopener noreferrer" class="text-link">View on GitHub <span aria-hidden="true">↗</span></a>
-                                <a href="https://devpost.com/software/devtest" target="_blank" rel="noopener noreferrer" class="text-link">Read on Devpost <span aria-hidden="true">↗</span></a>
-                            </div>
+                            <div class="tag-list"><span>RAG</span><span>Voyage AI</span><span>ChromaDB</span><span>Quarkus</span><span>FastAPI</span><span>Angular</span><span>Redis</span></div>
+                        </details>
+                        <div class="case-links">
+                            <a href="https://github.com/JimGalvan/BacklogrAPI" target="_blank" rel="noopener noreferrer" class="text-link">GitHub <span aria-hidden="true">↗</span></a>
+                            <a href="https://devpost.com/software/devtest" target="_blank" rel="noopener noreferrer" class="text-link">Devpost <span aria-hidden="true">↗</span></a>
                         </div>
                     </article>
 
-                    <article class="case-study">
-                        <div class="case-visual backlogr-visual" aria-hidden="true">
-                            <div class="visual-toolbar">
-                                <span></span><span></span><span></span>
-                                <code>reproduction.run</code>
-                            </div>
-                            <div class="ticket-panel">
-                                <div class="ticket-meta"><span>BUG REPORT</span><i>sandboxed</i></div>
-                                <strong>Last Name overwrites First Name at checkout</strong>
-                                <div class="analysis-line w-80"></div>
-                                <div class="analysis-line w-55"></div>
-                                <div class="analysis-result">
-                                    <span>✓</span>
-                                    <p><b>Verdict: reproduced</b>Expected vs. observed, with a recording of every step.</p>
-                                </div>
-                                <div class="analysis-result">
-                                    <span>↳</span>
-                                    <p><b>Sandbox destroyed</b>Container removed and firewall rule deleted.</p>
-                                </div>
-                            </div>
-                            <div class="context-rail">
-                                <span>REPORT</span><i></i><span>AGENT</span><i></i><span>SANDBOX</span><i></i><span>VERDICT</span>
-                            </div>
-                        </div>
-                        <div class="case-content">
-                            <div class="case-topline">
-                                <span class="project-index">02</span>
-                                <span class="project-status"><i></i> Open source</span>
-                            </div>
-                            <p class="project-type">AI agents · Sandboxed browser automation</p>
-                            <h3>reprobe + Navgent</h3>
-                            <p class="case-summary">
-                                Give reprobe a bug report, with written steps, screenshots, or a screen recording, and an agent tries to reproduce it in a real browser inside a disposable sandbox. It returns a verdict with the evidence and a recording of what it did.
-                            </p>
+                    <article class="project-card">
+                        <p class="project-type">AI agents · Open source</p>
+                        <h3>reprobe + Navgent</h3>
+                        <p class="case-summary">Give it a bug report and an agent tries to reproduce the bug in a real browser inside a disposable sandbox, then returns a verdict with evidence and a recording.</p>
+                        <details class="project-more">
+                            <summary>How it works</summary>
                             <dl class="case-details">
-                                <div><dt>Challenge</dt><dd>Let an AI agent drive a real browser on someone else’s site without leaking saved logins, reaching other hosts, or inventing results.</dd></div>
-                                <div><dt>Architecture</dt><dd>Each run gets its own gVisor-sandboxed Chromium with CPU, memory, and process limits and an egress firewall that only allows the target. A FastAPI app handles sign-in and keeps saved logins in an encrypted vault. The verdict tool rejects any observed value that isn’t on the page word for word.</dd></div>
+                                <div><dt>Sandbox</dt><dd>Each run gets its own gVisor-sandboxed Chromium with CPU, memory, and process limits and an egress firewall that only allows the target. Saved logins stay in an encrypted vault, and the verdict tool rejects any observed value that isn’t on the page word for word.</dd></div>
                                 <div><dt>Navgent</dt><dd>The agent runs on Navgent, my open-source Python browser agent built on LangChain and Playwright. It hands control back to a person for questions, MFA codes, and payments, and fills credentials into the page without sending them to the model.</dd></div>
                                 <div><dt>Cost</dt><dd>A demo run takes about 20 seconds end to end, sandbox included, and roughly $0.10 at list price.</dd></div>
                             </dl>
-                            <div class="tag-list project-tags">
-                                <span>Python</span><span>FastAPI</span><span>LangChain</span><span>Playwright</span><span>Docker</span><span>gVisor</span><span>Sandboxing</span>
-                            </div>
-                            <div class="case-links">
-                                <a href="https://github.com/JimGalvan/reprobe" target="_blank" rel="noopener noreferrer" class="text-link">reprobe on GitHub <span aria-hidden="true">↗</span></a>
-                                <a href="https://github.com/JimGalvan/Navgent" target="_blank" rel="noopener noreferrer" class="text-link">Navgent on GitHub <span aria-hidden="true">↗</span></a>
-                            </div>
+                            <div class="tag-list"><span>Python</span><span>FastAPI</span><span>LangChain</span><span>Playwright</span><span>Docker</span><span>gVisor</span></div>
+                        </details>
+                        <div class="case-links">
+                            <a href="https://github.com/JimGalvan/reprobe" target="_blank" rel="noopener noreferrer" class="text-link">reprobe <span aria-hidden="true">↗</span></a>
+                            <a href="https://github.com/JimGalvan/Navgent" target="_blank" rel="noopener noreferrer" class="text-link">Navgent <span aria-hidden="true">↗</span></a>
                         </div>
                     </article>
 
-                    <article class="case-study">
-                        <div class="case-visual image-visual nexmenus-visual">
-                            <a href="assets/images/projects/menu.png" class="glightbox" aria-label="Open a larger NexMenus screenshot">
-                                <img src="assets/images/projects/menu.png" width="1289" height="882" alt="NexMenus AI-assisted menu builder for creating a restaurant menu from natural-language input" loading="lazy">
-                            </a>
-                            <div class="image-overlay">
-                                <span>Natural language</span><i>→</i><span>Agent tools</span><i>→</i><span>Live storefront</span>
-                            </div>
-                        </div>
-                        <div class="case-content">
-                            <div class="case-topline">
-                                <span class="project-index">03</span>
-                                <span class="project-status"><i></i> Customer-facing SaaS</span>
-                            </div>
-                            <p class="project-type">Conversational AI agent · Tool execution · MCP</p>
-                            <h3>NexMenus</h3>
-                            <p class="case-summary">
-                                Helps small food businesses create and update complete digital menus and storefronts through natural-language requests, reducing setup work for non-technical users.
-                            </p>
+                    <article class="project-card">
+                        <p class="project-type">SaaS · Galvan Digital LLC</p>
+                        <h3>NexMenus</h3>
+                        <p class="case-summary">Menus and storefronts for small food businesses, with an agent that makes changes from plain-language requests. I run it and work directly with the restaurant owners who use it.</p>
+                        <details class="project-more">
+                            <summary>How it works</summary>
                             <dl class="case-details">
-                                <div><dt>Challenge</dt><dd>Turn incomplete conversational requests into reliable, multi-step menu changes without requiring users to understand the product’s backend operations.</dd></div>
-                                <div><dt>Agent design</dt><dd>Built a custom Java agent loop with structured tool calling, validation, recoverable errors, and internal API execution. Exposed the same production tools through MCP so external AI clients can manage storefronts without duplicating application logic.</dd></div>
-                                <div><dt>Customers</dt><dd>I run NexMenus through my LLC, Galvan Digital, and work directly with the restaurant owners who use it.</dd></div>
+                                <div><dt>Agent</dt><dd>A custom Java agent loop with structured tool calling, validation, recoverable errors, and internal API execution.</dd></div>
+                                <div><dt>MCP</dt><dd>The same tools are exposed over MCP, so external AI clients can manage storefronts without duplicating application logic.</dd></div>
                             </dl>
-                            <div class="tag-list project-tags">
-                                <span>Agent Loops</span><span>Structured Tool Calling</span><span>Tool Validation</span><span>Failure Recovery</span><span>MCP</span><span>Java</span>
-                            </div>
-                            <a href="https://nexmenus.com/" target="_blank" rel="noopener noreferrer" class="text-link">Visit NexMenus <span aria-hidden="true">↗</span></a>
+                            <div class="tag-list"><span>Java</span><span>Tool calling</span><span>MCP</span></div>
+                        </details>
+                        <div class="case-links">
+                            <a href="https://nexmenus.com/" target="_blank" rel="noopener noreferrer" class="text-link">nexmenus.com <span aria-hidden="true">↗</span></a>
+                            <a href="assets/images/projects/menu.png" class="glightbox text-link">Screenshot</a>
                         </div>
                     </article>
 
-                    <article class="case-study">
-                        <div class="case-visual backlogr-visual" aria-hidden="true">
-                            <div class="visual-toolbar">
-                                <span></span><span></span><span></span>
-                                <code>dispute.review</code>
-                            </div>
-                            <div class="ticket-panel">
-                                <div class="ticket-meta"><span>DISPUTE · ITEM NOT RECEIVED</span><i>awaiting approval</i></div>
-                                <strong>Buyer says the package never arrived</strong>
-                                <div class="analysis-line w-80"></div>
-                                <div class="analysis-line w-55"></div>
-                                <div class="analysis-result">
-                                    <span>!</span>
-                                    <p><b>Recommended response</b>One option PayPal allows, backed by checked evidence.</p>
-                                </div>
-                                <div class="analysis-result">
-                                    <span>↳</span>
-                                    <p><b>Executor</b>Acts only after a person approves.</p>
-                                </div>
-                            </div>
-                            <div class="context-rail">
-                                <span>EVIDENCE</span><i></i><span>AGENT</span><i></i><span>APPROVAL</span><i></i><span>PAYPAL</span>
-                            </div>
-                        </div>
-                        <div class="case-content">
-                            <div class="case-topline">
-                                <span class="project-index">04</span>
-                                <span class="project-status"><i></i> Open source</span>
-                            </div>
-                            <p class="project-type">AI agents · Payments safety</p>
-                            <h3>RefundOpsAI</h3>
-                            <p class="case-summary">
-                                An AI investigator for PayPal “item not received” disputes. It gathers evidence from the merchant’s tools, recommends one response PayPal allows, and acts only after a person approves.
-                            </p>
+                    <article class="project-card">
+                        <p class="project-type">AI agents · Open source</p>
+                        <h3>RefundOpsAI</h3>
+                        <p class="case-summary">Investigates PayPal “item not received” disputes, recommends a response PayPal allows, and acts only after a person approves.</p>
+                        <details class="project-more">
+                            <summary>How it works</summary>
                             <dl class="case-details">
-                                <div><dt>Challenge</dt><dd>An agent that can move money needs hard limits: it can’t act on its own, submit the same action twice, or follow instructions hidden in a customer email.</dd></div>
-                                <div><dt>Design</dt><dd>A two-key rule: the agent only reads, and a separate executor makes changes after approval, using idempotency keys and an audit trail. Evidence quotes are checked against the page text in code, and instructions found in emails are treated as untrusted.</dd></div>
+                                <div><dt>Design</dt><dd>The agent only reads. A separate executor makes changes after approval, using idempotency keys and an audit trail. Evidence quotes are checked against the page text in code, and instructions found in emails are treated as untrusted.</dd></div>
                                 <div><dt>Validation</dt><dd>Ran end to end against the PayPal REST sandbox, including a successful claim acceptance.</dd></div>
                             </dl>
-                            <div class="tag-list project-tags">
-                                <span>Python</span><span>Deep Agents</span><span>Django</span><span>HTMX</span><span>Playwright</span><span>PayPal REST API</span>
-                            </div>
-                            <div class="case-links">
-                                <a href="https://github.com/JimGalvan/RefundOpsAI" target="_blank" rel="noopener noreferrer" class="text-link">View on GitHub <span aria-hidden="true">↗</span></a>
-                            </div>
+                            <div class="tag-list"><span>Python</span><span>Deep Agents</span><span>Django</span><span>HTMX</span><span>Playwright</span><span>PayPal REST API</span></div>
+                        </details>
+                        <div class="case-links">
+                            <a href="https://github.com/JimGalvan/RefundOpsAI" target="_blank" rel="noopener noreferrer" class="text-link">GitHub <span aria-hidden="true">↗</span></a>
                         </div>
                     </article>
 
-                    <article class="case-study">
-                        <div class="case-visual image-visual">
-                            <a href="assets/images/sumo.png" class="glightbox" aria-label="Open a larger Sumo Car screenshot">
-                                <img src="assets/images/sumo.png" width="864" height="724" alt="Multiplayer cars driving in the Sumo Car 3D world" loading="lazy">
-                            </a>
-                            <div class="image-overlay">
-                                <span>Browser</span><i>↔</i><span>WebSocket</span><i>↔</i><span>Rust server</span>
-                            </div>
-                        </div>
-                        <div class="case-content">
-                            <div class="case-topline">
-                                <span class="project-index">05</span>
-                                <span class="project-status"><i></i> Live multiplayer game</span>
-                            </div>
-                            <p class="project-type">Real-time systems · 3D physics</p>
-                            <h3>Sumo Car</h3>
-                            <p class="case-summary">
-                                A multiplayer 3D driving game with physical steering, collisions, and a shared world synchronized in real time through a Rust backend.
-                            </p>
+                    <article class="project-card">
+                        <p class="project-type">Real-time · Game</p>
+                        <h3>Sumo Car</h3>
+                        <p class="case-summary">A multiplayer 3D driving game with physics-based steering and collisions, kept in sync in real time by a Rust server.</p>
+                        <details class="project-more">
+                            <summary>How it works</summary>
                             <dl class="case-details">
-                                <div><dt>Challenge</dt><dd>Keep independent browser clients synchronized while preserving responsive physics-based vehicle control.</dd></div>
                                 <div><dt>Architecture</dt><dd>Three.js and Rapier run the 3D simulation while a Tokio-based Rust service manages sessions and broadcasts player state over WebSockets.</dd></div>
                                 <div><dt>My role</dt><dd>Built the physics model, multiplayer protocol, concurrent server, shared-world state, and browser experience.</dd></div>
                             </dl>
-                            <div class="tag-list project-tags">
-                                <span>Rust</span><span>Tokio</span><span>WebSockets</span><span>TypeScript</span><span>Three.js</span><span>Rapier</span>
-                            </div>
-                            <a href="https://sumo-car.vercel.app/" target="_blank" rel="noopener noreferrer" class="text-link">Play Sumo Car <span aria-hidden="true">↗</span></a>
+                            <div class="tag-list"><span>Rust</span><span>Tokio</span><span>WebSockets</span><span>TypeScript</span><span>Three.js</span><span>Rapier</span></div>
+                        </details>
+                        <div class="case-links">
+                            <a href="https://sumo-car.vercel.app/" target="_blank" rel="noopener noreferrer" class="text-link">Play it <span aria-hidden="true">↗</span></a>
+                            <a href="assets/images/sumo.png" class="glightbox text-link">Screenshot</a>
                         </div>
                     </article>
-                </div>
 
-                <div class="more-work">
-                    <div class="more-work-heading">
-                        <p class="eyebrow">Additional work</p>
-                        <h3>Applied machine learning</h3>
-                    </div>
-                    <article class="compact-project">
-                        <a href="assets/images/projects/ok_screw.png" class="glightbox compact-image">
-                            <img src="assets/images/projects/ok_screw.png" width="832" height="774" alt="Anonymized surgical screw detection result" loading="lazy">
-                        </a>
-                        <div>
-                            <p class="project-type">Computer vision · Quality inspection</p>
-                            <h3>Surgical Screw Detection</h3>
-                            <p>Internal hackathon project at Alphatec: an object-detection pipeline for surgical screws using YOLOv8, PyTorch, Python, and OpenCV.</p>
-                            <div class="tag-list"><span>YOLOv8</span><span>PyTorch</span><span>OpenCV</span></div>
+                    <details class="project-card more-projects">
+                        <summary>
+                            <span class="project-type">Computer vision</span>
+                            <span class="more-projects-title">2 more projects</span>
+                        </summary>
+                        <div class="more-projects-list">
+                            <div>
+                                <h4>Surgical Screw Detection</h4>
+                                <p>Internal hackathon project at Alphatec: an object-detection pipeline for surgical screws using YOLOv8, PyTorch, Python, and OpenCV.</p>
+                            </div>
+                            <div>
+                                <h4>FoodPhotoEnhancer</h4>
+                                <p>Combines Grounding DINO and SAM to find the dish in a photo, mask it, and pick the main subject for enhancement.</p>
+                            </div>
                         </div>
-                    </article>
-                    <article class="compact-project">
-                        <a href="assets/images/detection.png" class="glightbox compact-image">
-                            <img src="assets/images/detection.png" width="1393" height="1116" alt="FoodPhotoEnhancer segmentation and detection interface" loading="lazy">
-                        </a>
-                        <div>
-                            <p class="project-type">Computer vision · Subject selection</p>
-                            <h3>FoodPhotoEnhancer</h3>
-                            <p>AI pipeline combining Grounding DINO and SAM to identify a dish, build a detailed mask, and select the most likely main subject for enhancement.</p>
-                            <div class="tag-list"><span>Grounding DINO</span><span>SAM</span><span>Python</span><span>Docker</span></div>
-                        </div>
-                    </article>
+                    </details>
                 </div>
             </div>
         </section>
@@ -422,14 +291,13 @@
             <div class="container">
                 <h2 class="eyebrow experience-label">Experience</h2>
                 <div class="experience-list">
-                    <article class="experience-item">
-                        <div class="experience-meta">
-                            <span>2023 — Present</span>
-                            <p>Carlsbad, CA</p>
-                        </div>
+                    <details class="experience-item">
+                        <summary>
+                            <span class="experience-meta"><span class="experience-dates">2023 — Present</span><span class="experience-place">Carlsbad, CA</span></span>
+                            <span class="experience-head"><span class="company">Alphatec Spine</span><h3>Software Engineer</h3></span>
+                            <span class="experience-toggle" aria-hidden="true"></span>
+                        </summary>
                         <div class="experience-content">
-                            <p class="company">Alphatec Spine</p>
-                            <h3>Software Engineer</h3>
                             <ul>
                                 <li>Design and develop production .NET microservices and REST APIs for a HIPAA-compliant medical cloud platform using ASP.NET Core, PostgreSQL, Redis, and Azure services.</li>
                                 <li>Redesigned a workflow spanning three backend services to fix duplicate records, cross-service race conditions, and records stuck in the wrong status, using idempotent operations, resilient error handling, and explicit state transitions.</li>
@@ -440,15 +308,14 @@
                             </ul>
                             <div class="tag-list"><span>.NET</span><span>Azure</span><span>PostgreSQL</span><span>Redis</span><span>Datadog</span><span>Vue.js</span><span>Python</span></div>
                         </div>
-                    </article>
-                    <article class="experience-item">
-                        <div class="experience-meta">
-                            <span>2024 — Present</span>
-                            <p>Own business</p>
-                        </div>
+                    </details>
+                    <details class="experience-item">
+                        <summary>
+                            <span class="experience-meta"><span class="experience-dates">2024 — Present</span><span class="experience-place">Own business</span></span>
+                            <span class="experience-head"><span class="company">Galvan Digital LLC</span><h3>Founder & Software Engineer</h3></span>
+                            <span class="experience-toggle" aria-hidden="true"></span>
+                        </summary>
                         <div class="experience-content">
-                            <p class="company">Galvan Digital LLC</p>
-                            <h3>Founder & Software Engineer</h3>
                             <ul>
                                 <li>Build and run NexMenus, a menu and storefront SaaS, working directly with the restaurant owners who use it.</li>
                                 <li>Built its conversational agent, which edits menus from plain-language requests through tool calling, and exposed the same tools over MCP.</li>
@@ -456,37 +323,35 @@
                             </ul>
                             <div class="tag-list"><span>Java</span><span>MCP</span><span>SaaS</span><span>Shopify</span></div>
                         </div>
-                    </article>
-                    <article class="experience-item">
-                        <div class="experience-meta">
-                            <span>2021 — 2023</span>
-                            <p>San Diego, CA</p>
-                        </div>
+                    </details>
+                    <details class="experience-item">
+                        <summary>
+                            <span class="experience-meta"><span class="experience-dates">2021 — 2023</span><span class="experience-place">San Diego, CA</span></span>
+                            <span class="experience-head"><span class="company">Ace Parking</span><h3>Test Engineer</h3></span>
+                            <span class="experience-toggle" aria-hidden="true"></span>
+                        </summary>
                         <div class="experience-content">
-                            <p class="company">Ace Parking</p>
-                            <h3>Test Engineer</h3>
                             <ul>
                                 <li>Rebuilt unstable CI/CD pipelines using Jenkins, Groovy, Docker, Ubuntu Linux, and AWS, with no dedicated DevOps support.</li>
                                 <li>Built UI and API test automation with Selenium, Java, JUnit, Postman, JavaScript, and Katalon, and fixed and stabilized 50+ automated test scripts across four customer-facing web apps.</li>
                             </ul>
                             <div class="tag-list"><span>Jenkins</span><span>Docker</span><span>AWS</span><span>Java</span><span>Selenium</span><span>Postman</span></div>
                         </div>
-                    </article>
-                    <article class="experience-item">
-                        <div class="experience-meta">
-                            <span>2020 — 2021</span>
-                            <p>San Diego, CA</p>
-                        </div>
+                    </details>
+                    <details class="experience-item">
+                        <summary>
+                            <span class="experience-meta"><span class="experience-dates">2020 — 2021</span><span class="experience-place">San Diego, CA</span></span>
+                            <span class="experience-head"><span class="company">Dexcom</span><h3>Software Test Development Engineer I</h3></span>
+                            <span class="experience-toggle" aria-hidden="true"></span>
+                        </summary>
                         <div class="experience-content">
-                            <p class="company">Dexcom</p>
-                            <h3>Software Test Development Engineer I</h3>
                             <ul>
                                 <li>Tested BLE and Wi-Fi glucose-monitoring devices and companion mobile apps in a regulated medical-device environment, working in Spanish and English with engineering teams in Mexico.</li>
                                 <li>Built and maintained automated iOS and Android UI tests using Java, JUnit, and Appium to expand regression coverage.</li>
                             </ul>
                             <div class="tag-list"><span>Java</span><span>Appium</span><span>JUnit</span><span>iOS</span><span>Android</span><span>BLE</span></div>
                         </div>
-                    </article>
+                    </details>
                 </div>
             </div>
         </section>
