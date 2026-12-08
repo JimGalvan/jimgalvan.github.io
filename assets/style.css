@@ -1993,3 +1993,27 @@ section {
         transition-duration: 0.01ms !important;
     }
 }
+
+/* Hero photo (replaces the old system diagram) */
+.hero-photo {
+    justify-self: end;
+    width: min(100%, 340px);
+}
+
+.hero-photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1;
+    object-fit: cover;
+    border: 1px solid var(--line);
+    border-radius: 18px;
+}
+
+@media (max-width: 1020px) {
+    .hero-photo {
+        justify-self: start;
+        width: 200px;
+        order: -1;
+    }
+}
